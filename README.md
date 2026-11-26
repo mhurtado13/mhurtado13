@@ -65,7 +65,7 @@ These are the main software packages I have developed
 | [**LungPredict1_paper**](https://github.com/VeraPancaldiLab/LungPredict1_paper) | Profiling the NSCLC tumor microenvironment from transcriptomic data. |
 | [**LungPredict_DC_paper**](https://github.com/VeraPancaldiLab/LungPredict_DC_paper) | Transcriptomic and spatial analysis of dendritic-cell subsets in immunotherapy response. |
 | [**NLC-CLL_HPC_exploration**](https://github.com/VeraPancaldiLab/NLC-CLL_HPC_exploration) | Parameter exploration for the NLC–CLL PhysiCell model. |
-| [**ABM_NLC-CLL**](https://github.com/VeraPancaldiLab/Agent-Based-Model-of-NLC-in-CLL) | Agent-based modeling of NLC dynamics in chronic lymphocytic leukemia. |
+| [**ABM_NLC-CLL**](https://github.com/VeraPancaldiLab/ABM_NLC-CLL) | Agent-based modeling of NLC dynamics in chronic lymphocytic leukemia. |
 
 ## Technical skills
 
